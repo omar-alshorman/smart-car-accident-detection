@@ -1,0 +1,15 @@
+{
+  "best_model": "resnet50v2",
+  "results": {
+    "custom_cnn": {
+      "val_accuracy": 0.8458333611488342,
+      "test_accuracy": 0.845,
+      "macro_f1": 0.84651498349291
+    },
+    "resnet50v2": {
+      "val_accuracy": 0.9458333253860474,
+      "test_accuracy": 0.9225,
+      "macro_f1": 0.9226458969593981
+    }
+  }
+}

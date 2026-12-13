@@ -1,0 +1,8 @@
+__pycache__/
+.ipynb_checkpoints/
+data/
+kaggle.json
+.env
+cloudflared*
+*.log
+models/*.keras
