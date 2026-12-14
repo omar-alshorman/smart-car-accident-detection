@@ -61,3 +61,4 @@ streamlit run app.py        # needs models/best_model.keras
 
 ## Authors
 Omar Alshorman · [LinkedIn](https://www.linkedin.com/in/omar-alshorman-388936221/)
+alshormanomar7@gmail.com
