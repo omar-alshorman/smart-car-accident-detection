@@ -47,6 +47,7 @@ Open `Smart_Accident_Detection_Full.ipynb` in Google Colab (GPU runtime) and run
 pip install -r requirements.txt
 streamlit run app.py        # needs models/best_model.keras
 ```
+**Pre-trained model:** download `best_model.keras` from the [Releases page](https://github.com/omar-alshorman/smart-car-accident-detection/releases/tag/v1.0) and place it in a `models/` folder next to `app.py`.
 
 ## Data quality notes
 - Corrupt images found and excluded from the EDA: 0
